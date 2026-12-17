@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="1211" viewBox="0 0 1300 1211" font-family="DejaVu Sans, sans-serif"><title>Two-player reaction timer — Uno R3 circuit schematic</title>
+<rect x="0" y="0" width="1300" height="1211" fill="white" stroke="white" stroke-width="2.5"/>
+<text x="60" y="55" text-anchor="start" font-size="18" fill="#00776a" font-weight="700">PARTLARK   /   CIRCUIT 12</text>
+<text x="60" y="109" text-anchor="start" font-size="38" fill="#172c42" font-weight="700">Two-player reaction timer</text>
+<text x="1230" y="107" text-anchor="end" font-size="22" fill="#495f71" font-weight="600">USB   /   Uno R3</text>
+<path d="M60 139H1240" fill="none" stroke="#172c42" stroke-width="2" stroke-linejoin="round"/>
+<rect x="60" y="200" width="285" height="842" fill="#f4f8fa" stroke="#172c42" stroke-width="2.5"/>
+<text x="78" y="232" text-anchor="start" font-size="23" fill="#172c42" font-weight="700">U1   Uno R3</text>
+<text x="78" y="256" text-anchor="start" font-size="16" fill="#495f71" font-weight="500">ATmega328P  •  5 V</text>
+<path d="M60 270h285" fill="none" stroke="#172c42" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="323" y="301" text-anchor="end" font-size="20" fill="#c02636" font-weight="700">5V</text>
+<text x="323" y="362" text-anchor="end" font-size="20" fill="#172c42" font-weight="700">GND</text>
+<path d="M345 294H415V330" fill="none" stroke="#c02636" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M345 355H470V376" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M345 355H470V376" fill="none" stroke="#172c42" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M470 376v12m-16 0h32m-26 7h20m-14 7h8" fill="none" stroke="#172c42" stroke-width="3" stroke-linejoin="round"/>
+<rect x="854" y="232" width="380" height="250" fill="#f4f8fa" stroke="#172c42" stroke-width="2.5"/>
+<text x="872" y="264" text-anchor="start" font-size="23" fill="#172c42" font-weight="700">U2   TM1637</text>
+<text x="872" y="288" text-anchor="start" font-size="16" fill="#495f71" font-weight="500">Four-digit display</text>
+<path d="M854 302h380" fill="none" stroke="#172c42" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M415 330H854" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M415 330H854" fill="none" stroke="#c02636" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="874" y="337" text-anchor="start" font-size="20" fill="#c02636" font-weight="700">VCC</text>
+<path d="M470 372H854" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M470 372H854" fill="none" stroke="#172c42" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="874" y="379" text-anchor="start" font-size="20" fill="#172c42" font-weight="700">GND</text>
+<text x="323" y="421" text-anchor="end" font-size="20" fill="#00776a" font-weight="700">D2</text>
+<path d="M345 414H854" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M345 414H854" fill="none" stroke="#00776a" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="874" y="421" text-anchor="start" font-size="20" fill="#00776a" font-weight="700">CLK</text>
+<text x="323" y="463" text-anchor="end" font-size="20" fill="#165abc" font-weight="700">D3</text>
+<path d="M345 456H854" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M345 456H854" fill="none" stroke="#165abc" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="874" y="463" text-anchor="start" font-size="20" fill="#165abc" font-weight="700">DIO</text>
+<text x="323" y="572" text-anchor="end" font-size="20" fill="#165abc" font-weight="700">D6</text>
+<path d="M345 565H594" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M345 565H594" fill="none" stroke="#165abc" stroke-width="3.5" stroke-linejoin="round"/>
+<rect x="594" y="555" width="85" height="20" fill="white" stroke="#172c42" stroke-width="2.5"/>
+<text x="636" y="547" text-anchor="middle" font-size="17" fill="#172c42" font-weight="600">R1   330 Ω</text>
+<path d="M679 565H810M840 565H1120" fill="none" stroke="#172c42" stroke-width="3" stroke-linejoin="round"/>
+<path d="M810 549v32l30 -16Z" fill="#172c42"/>
+<path d="M840 548v34" fill="none" stroke="#172c42" stroke-width="3" stroke-linejoin="round"/>
+<path d="M819 543l15 -15m-9 0h9v9" fill="none" stroke="#172c42" stroke-width="2" stroke-linejoin="round"/>
+<path d="M837 543l15 -15m-9 0h9v9" fill="none" stroke="#172c42" stroke-width="2" stroke-linejoin="round"/>
+<text x="784" y="557" text-anchor="start" font-size="15" fill="#172c42" font-weight="500">A</text>
+<text x="852" y="557" text-anchor="start" font-size="15" fill="#172c42" font-weight="500">K</text>
+<text x="877" y="555" text-anchor="start" font-size="17" fill="#172c42" font-weight="700">LED1  Red / P1</text>
+<path d="M1120 565v12m-16 0h32m-26 7h20m-14 7h8" fill="none" stroke="#172c42" stroke-width="3" stroke-linejoin="round"/>
+<text x="323" y="655" text-anchor="end" font-size="20" fill="#165abc" font-weight="700">D7</text>
+<path d="M345 648H594" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M345 648H594" fill="none" stroke="#165abc" stroke-width="3.5" stroke-linejoin="round"/>
+<rect x="594" y="638" width="85" height="20" fill="white" stroke="#172c42" stroke-width="2.5"/>
+<text x="636" y="630" text-anchor="middle" font-size="17" fill="#172c42" font-weight="600">R2   330 Ω</text>
+<path d="M679 648H810M840 648H1120" fill="none" stroke="#172c42" stroke-width="3" stroke-linejoin="round"/>
+<path d="M810 632v32l30 -16Z" fill="#172c42"/>
+<path d="M840 631v34" fill="none" stroke="#172c42" stroke-width="3" stroke-linejoin="round"/>
+<path d="M819 626l15 -15m-9 0h9v9" fill="none" stroke="#172c42" stroke-width="2" stroke-linejoin="round"/>
+<path d="M837 626l15 -15m-9 0h9v9" fill="none" stroke="#172c42" stroke-width="2" stroke-linejoin="round"/>
+<text x="784" y="640" text-anchor="start" font-size="15" fill="#172c42" font-weight="500">A</text>
+<text x="852" y="640" text-anchor="start" font-size="15" fill="#172c42" font-weight="500">K</text>
+<text x="877" y="638" text-anchor="start" font-size="17" fill="#172c42" font-weight="700">LED2  Yellow / go</text>
+<path d="M1120 648v12m-16 0h32m-26 7h20m-14 7h8" fill="none" stroke="#172c42" stroke-width="3" stroke-linejoin="round"/>
+<text x="323" y="738" text-anchor="end" font-size="20" fill="#165abc" font-weight="700">D8</text>
+<path d="M345 731H594" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M345 731H594" fill="none" stroke="#165abc" stroke-width="3.5" stroke-linejoin="round"/>
+<rect x="594" y="721" width="85" height="20" fill="white" stroke="#172c42" stroke-width="2.5"/>
+<text x="636" y="713" text-anchor="middle" font-size="17" fill="#172c42" font-weight="600">R3   330 Ω</text>
+<path d="M679 731H810M840 731H1120" fill="none" stroke="#172c42" stroke-width="3" stroke-linejoin="round"/>
+<path d="M810 715v32l30 -16Z" fill="#172c42"/>
+<path d="M840 714v34" fill="none" stroke="#172c42" stroke-width="3" stroke-linejoin="round"/>
+<path d="M819 709l15 -15m-9 0h9v9" fill="none" stroke="#172c42" stroke-width="2" stroke-linejoin="round"/>
+<path d="M837 709l15 -15m-9 0h9v9" fill="none" stroke="#172c42" stroke-width="2" stroke-linejoin="round"/>
+<text x="784" y="723" text-anchor="start" font-size="15" fill="#172c42" font-weight="500">A</text>
+<text x="852" y="723" text-anchor="start" font-size="15" fill="#172c42" font-weight="500">K</text>
+<text x="877" y="721" text-anchor="start" font-size="17" fill="#172c42" font-weight="700">LED3  Green / P2</text>
+<path d="M1120 731v12m-16 0h32m-26 7h20m-14 7h8" fill="none" stroke="#172c42" stroke-width="3" stroke-linejoin="round"/>
+<text x="323" y="819" text-anchor="end" font-size="20" fill="#7844a5" font-weight="700">D9</text>
+<path d="M345 812H750" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M345 812H750" fill="none" stroke="#7844a5" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M750 812l65 -26M815 812H1120" fill="none" stroke="#172c42" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="750" cy="812" r="5" fill="white" stroke="#172c42" stroke-width="2"/>
+<circle cx="815" cy="812" r="5" fill="white" stroke="#172c42" stroke-width="2"/>
+<path d="M1120 812v12m-16 0h32m-26 7h20m-14 7h8" fill="none" stroke="#172c42" stroke-width="3" stroke-linejoin="round"/>
+<text x="850" y="802" text-anchor="start" font-size="19" fill="#172c42" font-weight="700">S1  Player 1</text>
+<text x="323" y="899" text-anchor="end" font-size="20" fill="#7844a5" font-weight="700">D10</text>
+<path d="M345 892H750" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M345 892H750" fill="none" stroke="#7844a5" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M750 892l65 -26M815 892H1120" fill="none" stroke="#172c42" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="750" cy="892" r="5" fill="white" stroke="#172c42" stroke-width="2"/>
+<circle cx="815" cy="892" r="5" fill="white" stroke="#172c42" stroke-width="2"/>
+<path d="M1120 892v12m-16 0h32m-26 7h20m-14 7h8" fill="none" stroke="#172c42" stroke-width="3" stroke-linejoin="round"/>
+<text x="850" y="882" text-anchor="start" font-size="19" fill="#172c42" font-weight="700">S2  Player 2</text>
+<text x="323" y="979" text-anchor="end" font-size="20" fill="#7844a5" font-weight="700">D11</text>
+<path d="M345 972H750" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M345 972H750" fill="none" stroke="#7844a5" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M750 972l65 -26M815 972H1120" fill="none" stroke="#172c42" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="750" cy="972" r="5" fill="white" stroke="#172c42" stroke-width="2"/>
+<circle cx="815" cy="972" r="5" fill="white" stroke="#172c42" stroke-width="2"/>
+<path d="M1120 972v12m-16 0h32m-26 7h20m-14 7h8" fill="none" stroke="#172c42" stroke-width="3" stroke-linejoin="round"/>
+<text x="850" y="962" text-anchor="start" font-size="19" fill="#172c42" font-weight="700">S3  Start</text>
+<circle cx="415" cy="330" r="5" fill="#c02636" stroke="#c02636" stroke-width="2"/>
+<circle cx="470" cy="372" r="5" fill="#172c42" stroke="#172c42" stroke-width="2"/>
+<path d="M60 1106H1240" fill="none" stroke="#172c42" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="60" y="1145" text-anchor="start" font-size="19" fill="#172c42" font-weight="700">Use three normally open switches. Enable the internal pull-ups on D9, D10 and D11.</text>
+<text x="60" y="1182" text-anchor="start" font-size="18" fill="#495f71" font-weight="500">Filled dots join wires. Crossings without dots are separate. All ground symbols connect to U1 GND.</text>
+</svg>

@@ -1,0 +1,56 @@
+# ESP32 Wi-Fi OLED message board
+
+[All builds](../README.md) · [PartLark BOM](BOM.md) · [CSV](BOM.csv) · [Arduino sketch](Messages/Messages.ino)
+
+Put a small sign on your desk and change it from a phone without installing an app. The ESP32 hosts a private Wi-Fi hotspot and serves a form that writes three lines to the OLED. Try “Recording” or “Back at 3”. This adaptation replaces the reference project's LED switches with a text display. Messages live in RAM and disappear on reset.
+
+**Intermediate** · Local HTTP forms and access point mode · USB powered
+
+## 1. Prepare the bench
+
+Check the [parts and variant notes](BOM.md). Use one [ESP32-WROOM-32E DevKit](https://partlark.xyz/p/c-esp32-wroom-32e-development-boards-7adcc435be) and a four-pin I²C OLED. Check that the headers are soldered. Plug the ESP32 into your computer by itself first and identify the new serial port. Disconnect USB before fitting any jumpers.
+
+## 2. Wire by label
+
+![Wi-Fi message board circuit schematic](wiring.svg)
+
+[Open the full-size SVG](wiring.svg). The symbols show electrical connections. Use the row table below for breadboard placement.
+
+Keep the modules beside the breadboard. Use the female sockets on their header pins and the male ends in the breadboard. On a standard board A–E of a numbered row are connected. Use just that side of the centre gap. Each row below is a separate electrical connection.
+
+| Row | A · ESP32 | B · OLED | C · Unused |
+|---|---|---|---|
+| 1 | 3V3 | VCC | — |
+| 2 | GND | GND | — |
+| 3 | GPIO21 | SDA | — |
+| 4 | GPIO22 | SCL | — |
+
+1. Connect the two power rows first. Use only 3V3 and GND. Keep 5V and VIN on the ESP32 disconnected.
+2. Connect OLED data and clock to the indicated rows. Some screens label clock SCK. Check printed labels because VCC and GND can trade places.
+3. Fill column C only where shown. A dash means leave the hole empty. Match GPIO numbers to the board markings, never the physical pin position. A module supply marked VIN is suitable only if its documentation accepts 3.3 V.
+
+## 3. Prepare the phone
+
+Arrange the screen facing outward and keep a phone nearby. The ESP32 creates its own network called **PartLark-Sign**. It generates a fresh 16-character password on every boot. No home network settings are needed. Anyone connected can change the message. Keep the password private and use only non-sensitive text because the form uses local HTTP.
+
+## 4. Install and upload
+
+1. Install [Arduino IDE 2](https://www.arduino.cc/en/software/). In Preferences add `https://espressif.github.io/arduino-esp32/package_esp32_index.json` to Additional Boards Manager URLs. In Boards Manager install **esp32 by Espressif Systems** version 3.x.
+2. In Library Manager install **Adafruit SSD1306** and **Adafruit GFX Library**. The remaining libraries come with the ESP32 core. Accept all dependencies, including Adafruit BusIO and Adafruit Unified Sensor when offered.
+3. Open [Messages.ino](Messages/Messages.ino) from its extracted folder. Keep [common.h](Messages/common.h) beside it. Choose **ESP32 Dev Module**, reconnect USB, select the board port and click Verify, then Upload.
+4. Open Serial Monitor at **115200 baud** and press EN once. Expect an I²C scan showing 0x3C or 0x3D. The display briefly says **OLED ready**. Reset repeats the scan.
+
+If upload stalls at Connecting, hold BOOT until writing starts, then release it. If there is no port, try a known data cable. For a blank display, disconnect power and check the screen address, controller and SDA/SCL order. A device can acknowledge its address even with the wrong display driver.
+
+## 5. Test and calibrate
+
+1. After upload, note the password and IP on the OLED. Join **PartLark-Sign** from your phone. Choose to stay connected if the phone reports no internet. Temporarily disable automatic switching to cellular if necessary.
+2. Enter `http://` followed by the displayed IP in the browser address bar. Bookmark it before sending the first message because the sign will replace the setup details.
+3. Submit `1234567890ABCDEFGHIJabcdefghij`. Expect one group per line. The sketch trims leading and trailing spaces and wraps every ten characters. Use ordinary ASCII letters, numbers and punctuation. Emoji and accented letters are rejected.
+4. Send a shorter message and confirm all old characters disappear. Press EN to erase the sign and change the password.
+
+**Cannot reconnect after reset?** Forget the saved network on the phone and join with the new key. Check that the browser uses HTTP. If several signs are nearby, change both occurrences of PartLark-Sign in the sketch to a unique short name.
+
+## Design credit
+
+Inspired by [ESP32 Web Server Controlling LED Lights](https://www.instructables.com/ESP32-Web-Server-Controlling-LED-Lights/) by Lan_Makerfabs on Instructables. This build uses its own sketch and wiring. Use the schematic above throughout.

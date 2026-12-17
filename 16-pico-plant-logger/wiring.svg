@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="1426" viewBox="0 0 1300 1426" font-family="DejaVu Sans, sans-serif"><title>Plant and climate logger — Pico circuit schematic</title>
+<rect x="0" y="0" width="1300" height="1426" fill="white" stroke="white" stroke-width="2.5"/>
+<text x="60" y="55" text-anchor="start" font-size="18" fill="#00776a" font-weight="700">PARTLARK   /   CIRCUIT 16</text>
+<text x="60" y="109" text-anchor="start" font-size="38" fill="#172c42" font-weight="700">Plant and climate logger</text>
+<text x="1230" y="107" text-anchor="end" font-size="22" fill="#495f71" font-weight="600">USB   /   Pico</text>
+<path d="M60 139H1240" fill="none" stroke="#172c42" stroke-width="2" stroke-linejoin="round"/>
+<rect x="60" y="200" width="285" height="1057" fill="#f4f8fa" stroke="#172c42" stroke-width="2.5"/>
+<text x="78" y="232" text-anchor="start" font-size="23" fill="#172c42" font-weight="700">U1   Pico</text>
+<text x="78" y="256" text-anchor="start" font-size="16" fill="#495f71" font-weight="500">RP2040  •  physical pins in ( )</text>
+<path d="M60 270h285" fill="none" stroke="#172c42" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="323" y="301" text-anchor="end" font-size="20" fill="#c02636" font-weight="700">3V3 OUT (36)</text>
+<text x="323" y="362" text-anchor="end" font-size="20" fill="#172c42" font-weight="700">GND (38)</text>
+<path d="M345 294H415V955" fill="none" stroke="#c02636" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M345 355H470V1001" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M345 355H470V1001" fill="none" stroke="#172c42" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M470 1001v12m-16 0h32m-26 7h20m-14 7h8" fill="none" stroke="#172c42" stroke-width="3" stroke-linejoin="round"/>
+<rect x="854" y="232" width="380" height="250" fill="#f4f8fa" stroke="#172c42" stroke-width="2.5"/>
+<text x="872" y="264" text-anchor="start" font-size="23" fill="#172c42" font-weight="700">U2   SSD1306</text>
+<text x="872" y="288" text-anchor="start" font-size="16" fill="#495f71" font-weight="500">128 × 64 OLED   /   0x3C</text>
+<path d="M854 302h380" fill="none" stroke="#172c42" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M415 330H854" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M415 330H854" fill="none" stroke="#c02636" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="874" y="337" text-anchor="start" font-size="20" fill="#c02636" font-weight="700">VCC</text>
+<path d="M470 372H854" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M470 372H854" fill="none" stroke="#172c42" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="874" y="379" text-anchor="start" font-size="20" fill="#172c42" font-weight="700">GND</text>
+<text x="323" y="421" text-anchor="end" font-size="20" fill="#00776a" font-weight="700">GP4 (6)</text>
+<path d="M345 414H854" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M345 414H854" fill="none" stroke="#00776a" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="874" y="421" text-anchor="start" font-size="20" fill="#00776a" font-weight="700">SDA</text>
+<text x="323" y="463" text-anchor="end" font-size="20" fill="#165abc" font-weight="700">GP5 (7)</text>
+<path d="M345 456H854" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M345 456H854" fill="none" stroke="#165abc" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="874" y="463" text-anchor="start" font-size="20" fill="#165abc" font-weight="700">SCL</text>
+<rect x="854" y="552" width="380" height="250" fill="#f4f8fa" stroke="#172c42" stroke-width="2.5"/>
+<text x="872" y="584" text-anchor="start" font-size="23" fill="#172c42" font-weight="700">U3   BME280</text>
+<text x="872" y="608" text-anchor="start" font-size="16" fill="#495f71" font-weight="500">I²C mode   /   0x76</text>
+<path d="M854 622h380" fill="none" stroke="#172c42" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M415 650H854" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M415 650H854" fill="none" stroke="#c02636" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="874" y="657" text-anchor="start" font-size="20" fill="#c02636" font-weight="700">VCC</text>
+<path d="M470 692H854" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M470 692H854" fill="none" stroke="#172c42" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="874" y="699" text-anchor="start" font-size="20" fill="#172c42" font-weight="700">GND</text>
+<path d="M680 414H680V734H854" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M680 414H680V734H854" fill="none" stroke="#00776a" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="874" y="741" text-anchor="start" font-size="20" fill="#00776a" font-weight="700">SDA</text>
+<path d="M605 456H605V776H854" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M605 456H605V776H854" fill="none" stroke="#165abc" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="874" y="783" text-anchor="start" font-size="20" fill="#165abc" font-weight="700">SCL</text>
+<rect x="854" y="857" width="380" height="208" fill="#f4f8fa" stroke="#172c42" stroke-width="2.5"/>
+<text x="872" y="889" text-anchor="start" font-size="23" fill="#172c42" font-weight="700">U4   HW-390</text>
+<text x="872" y="913" text-anchor="start" font-size="16" fill="#495f71" font-weight="500">Analog soil moisture probe</text>
+<path d="M854 927h380" fill="none" stroke="#172c42" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M415 955H854" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M415 955H854" fill="none" stroke="#c02636" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="874" y="962" text-anchor="start" font-size="20" fill="#c02636" font-weight="700">VCC</text>
+<path d="M470 997H854" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M470 997H854" fill="none" stroke="#172c42" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="874" y="1004" text-anchor="start" font-size="20" fill="#172c42" font-weight="700">GND</text>
+<text x="323" y="1046" text-anchor="end" font-size="20" fill="#a54700" font-weight="700">GP26 (31)</text>
+<path d="M345 1039H854" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M345 1039H854" fill="none" stroke="#a54700" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="874" y="1046" text-anchor="start" font-size="20" fill="#a54700" font-weight="700">AO</text>
+<text x="323" y="1122" text-anchor="end" font-size="20" fill="#7844a5" font-weight="700">GP14 (19)</text>
+<path d="M345 1115H750" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M345 1115H750" fill="none" stroke="#7844a5" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M750 1115l65 -26M815 1115H1120" fill="none" stroke="#172c42" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="750" cy="1115" r="5" fill="white" stroke="#172c42" stroke-width="2"/>
+<circle cx="815" cy="1115" r="5" fill="white" stroke="#172c42" stroke-width="2"/>
+<path d="M1120 1115v12m-16 0h32m-26 7h20m-14 7h8" fill="none" stroke="#172c42" stroke-width="3" stroke-linejoin="round"/>
+<text x="850" y="1105" text-anchor="start" font-size="19" fill="#172c42" font-weight="700">S1  Page</text>
+<text x="323" y="1202" text-anchor="end" font-size="20" fill="#165abc" font-weight="700">GP15 (20)</text>
+<path d="M345 1195H594" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M345 1195H594" fill="none" stroke="#165abc" stroke-width="3.5" stroke-linejoin="round"/>
+<rect x="594" y="1185" width="85" height="20" fill="white" stroke="#172c42" stroke-width="2.5"/>
+<text x="636" y="1177" text-anchor="middle" font-size="17" fill="#172c42" font-weight="600">R1   330 Ω</text>
+<path d="M679 1195H810M840 1195H1120" fill="none" stroke="#172c42" stroke-width="3" stroke-linejoin="round"/>
+<path d="M810 1179v32l30 -16Z" fill="#172c42"/>
+<path d="M840 1178v34" fill="none" stroke="#172c42" stroke-width="3" stroke-linejoin="round"/>
+<path d="M819 1173l15 -15m-9 0h9v9" fill="none" stroke="#172c42" stroke-width="2" stroke-linejoin="round"/>
+<path d="M837 1173l15 -15m-9 0h9v9" fill="none" stroke="#172c42" stroke-width="2" stroke-linejoin="round"/>
+<text x="784" y="1187" text-anchor="start" font-size="15" fill="#172c42" font-weight="500">A</text>
+<text x="852" y="1187" text-anchor="start" font-size="15" fill="#172c42" font-weight="500">K</text>
+<text x="877" y="1185" text-anchor="start" font-size="17" fill="#172c42" font-weight="700">LED1  Red / dry</text>
+<path d="M1120 1195v12m-16 0h32m-26 7h20m-14 7h8" fill="none" stroke="#172c42" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="415" cy="330" r="5" fill="#c02636" stroke="#c02636" stroke-width="2"/>
+<circle cx="470" cy="372" r="5" fill="#172c42" stroke="#172c42" stroke-width="2"/>
+<circle cx="415" cy="650" r="5" fill="#c02636" stroke="#c02636" stroke-width="2"/>
+<circle cx="470" cy="692" r="5" fill="#172c42" stroke="#172c42" stroke-width="2"/>
+<circle cx="680" cy="414" r="5" fill="#00776a" stroke="#00776a" stroke-width="2"/>
+<circle cx="605" cy="456" r="5" fill="#165abc" stroke="#165abc" stroke-width="2"/>
+<circle cx="415" cy="955" r="5" fill="#c02636" stroke="#c02636" stroke-width="2"/>
+<circle cx="470" cy="997" r="5" fill="#172c42" stroke="#172c42" stroke-width="2"/>
+<path d="M60 1321H1240" fill="none" stroke="#172c42" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="60" y="1360" text-anchor="start" font-size="19" fill="#172c42" font-weight="700">Use a 3.3 V probe. SDA and SCL each connect to both the display and the climate sensor.</text>
+<text x="60" y="1397" text-anchor="start" font-size="18" fill="#495f71" font-weight="500">Filled dots join wires. Crossings without dots are separate. All ground symbols connect to U1 GND.</text>
+</svg>

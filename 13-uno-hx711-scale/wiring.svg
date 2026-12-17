@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="1226" viewBox="0 0 1300 1226" font-family="DejaVu Sans, sans-serif"><title>Calibrated tabletop scale — Uno R3 circuit schematic</title>
+<rect x="0" y="0" width="1300" height="1226" fill="white" stroke="white" stroke-width="2.5"/>
+<text x="60" y="55" text-anchor="start" font-size="18" fill="#00776a" font-weight="700">PARTLARK   /   CIRCUIT 13</text>
+<text x="60" y="109" text-anchor="start" font-size="38" fill="#172c42" font-weight="700">Calibrated tabletop scale</text>
+<text x="1230" y="107" text-anchor="end" font-size="22" fill="#495f71" font-weight="600">USB   /   Uno R3</text>
+<path d="M60 139H1240" fill="none" stroke="#172c42" stroke-width="2" stroke-linejoin="round"/>
+<rect x="60" y="200" width="285" height="857" fill="#f4f8fa" stroke="#172c42" stroke-width="2.5"/>
+<text x="78" y="232" text-anchor="start" font-size="23" fill="#172c42" font-weight="700">U1   Uno R3</text>
+<text x="78" y="256" text-anchor="start" font-size="16" fill="#495f71" font-weight="500">ATmega328P  •  5 V</text>
+<path d="M60 270h285" fill="none" stroke="#172c42" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="323" y="301" text-anchor="end" font-size="20" fill="#c02636" font-weight="700">5V</text>
+<text x="323" y="362" text-anchor="end" font-size="20" fill="#172c42" font-weight="700">GND</text>
+<path d="M345 294H415V650" fill="none" stroke="#c02636" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M345 355H470V696" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M345 355H470V696" fill="none" stroke="#172c42" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M470 696v12m-16 0h32m-26 7h20m-14 7h8" fill="none" stroke="#172c42" stroke-width="3" stroke-linejoin="round"/>
+<rect x="854" y="232" width="380" height="250" fill="#f4f8fa" stroke="#172c42" stroke-width="2.5"/>
+<text x="872" y="264" text-anchor="start" font-size="23" fill="#172c42" font-weight="700">U2   TM1637</text>
+<text x="872" y="288" text-anchor="start" font-size="16" fill="#495f71" font-weight="500">Four-digit display</text>
+<path d="M854 302h380" fill="none" stroke="#172c42" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M415 330H854" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M415 330H854" fill="none" stroke="#c02636" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="874" y="337" text-anchor="start" font-size="20" fill="#c02636" font-weight="700">VCC</text>
+<path d="M470 372H854" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M470 372H854" fill="none" stroke="#172c42" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="874" y="379" text-anchor="start" font-size="20" fill="#172c42" font-weight="700">GND</text>
+<text x="323" y="421" text-anchor="end" font-size="20" fill="#00776a" font-weight="700">D2</text>
+<path d="M345 414H854" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M345 414H854" fill="none" stroke="#00776a" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="874" y="421" text-anchor="start" font-size="20" fill="#00776a" font-weight="700">CLK</text>
+<text x="323" y="463" text-anchor="end" font-size="20" fill="#165abc" font-weight="700">D3</text>
+<path d="M345 456H854" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M345 456H854" fill="none" stroke="#165abc" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="874" y="463" text-anchor="start" font-size="20" fill="#165abc" font-weight="700">DIO</text>
+<rect x="595" y="552" width="245" height="250" fill="#f4f8fa" stroke="#172c42" stroke-width="2.5"/>
+<text x="613" y="584" text-anchor="start" font-size="23" fill="#172c42" font-weight="700">U3   HX711</text>
+<text x="613" y="608" text-anchor="start" font-size="16" fill="#495f71" font-weight="500">5 V breakout</text>
+<path d="M595 622h245" fill="none" stroke="#172c42" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M415 650H595" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M415 650H595" fill="none" stroke="#c02636" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="615" y="657" text-anchor="start" font-size="20" fill="#c02636" font-weight="700">VCC</text>
+<path d="M470 692H595" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M470 692H595" fill="none" stroke="#172c42" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="615" y="699" text-anchor="start" font-size="20" fill="#172c42" font-weight="700">GND</text>
+<text x="323" y="741" text-anchor="end" font-size="20" fill="#00776a" font-weight="700">D4</text>
+<path d="M345 734H595" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M345 734H595" fill="none" stroke="#00776a" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="615" y="741" text-anchor="start" font-size="20" fill="#00776a" font-weight="700">DT</text>
+<text x="323" y="783" text-anchor="end" font-size="20" fill="#165abc" font-weight="700">D5</text>
+<path d="M345 776H595" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M345 776H595" fill="none" stroke="#165abc" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="615" y="783" text-anchor="start" font-size="20" fill="#165abc" font-weight="700">SCK</text>
+<rect x="1020" y="552" width="224" height="250" fill="#f4f8fa" stroke="#172c42" stroke-width="2.5"/>
+<text x="1038" y="584" text-anchor="start" font-size="23" fill="#172c42" font-weight="700">B1   Load cell</text>
+<text x="1038" y="608" text-anchor="start" font-size="16" fill="#495f71" font-weight="500">1 kg full bridge</text>
+<path d="M1020 622h224" fill="none" stroke="#172c42" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="820" y="656" text-anchor="end" font-size="18" fill="#c02636" font-weight="700">E+</text>
+<path d="M840 650H1020" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M840 650H1020" fill="none" stroke="#c02636" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="1035" y="656" text-anchor="start" font-size="18" fill="#c02636" font-weight="700">EXC+</text>
+<text x="820" y="698" text-anchor="end" font-size="18" fill="#172c42" font-weight="700">E−</text>
+<path d="M840 692H1020" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M840 692H1020" fill="none" stroke="#172c42" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="1035" y="698" text-anchor="start" font-size="18" fill="#172c42" font-weight="700">EXC−</text>
+<text x="820" y="740" text-anchor="end" font-size="18" fill="#00776a" font-weight="700">A+</text>
+<path d="M840 734H1020" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M840 734H1020" fill="none" stroke="#00776a" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="1035" y="740" text-anchor="start" font-size="18" fill="#00776a" font-weight="700">SIG+</text>
+<text x="820" y="782" text-anchor="end" font-size="18" fill="#165abc" font-weight="700">A−</text>
+<path d="M840 776H1020" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M840 776H1020" fill="none" stroke="#165abc" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="1035" y="782" text-anchor="start" font-size="18" fill="#165abc" font-weight="700">SIG−</text>
+<text x="323" y="892" text-anchor="end" font-size="20" fill="#7844a5" font-weight="700">D6</text>
+<path d="M345 885H750" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M345 885H750" fill="none" stroke="#7844a5" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M750 885l65 -26M815 885H1120" fill="none" stroke="#172c42" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="750" cy="885" r="5" fill="white" stroke="#172c42" stroke-width="2"/>
+<circle cx="815" cy="885" r="5" fill="white" stroke="#172c42" stroke-width="2"/>
+<path d="M1120 885v12m-16 0h32m-26 7h20m-14 7h8" fill="none" stroke="#172c42" stroke-width="3" stroke-linejoin="round"/>
+<text x="850" y="875" text-anchor="start" font-size="19" fill="#172c42" font-weight="700">S1  Tare</text>
+<text x="323" y="982" text-anchor="end" font-size="20" fill="#7844a5" font-weight="700">D7</text>
+<path d="M345 975H750" fill="none" stroke="white" stroke-width="10" stroke-linejoin="round"/>
+<path d="M345 975H750" fill="none" stroke="#7844a5" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M750 975l65 -26M815 975H1120" fill="none" stroke="#172c42" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="750" cy="975" r="5" fill="white" stroke="#172c42" stroke-width="2"/>
+<circle cx="815" cy="975" r="5" fill="white" stroke="#172c42" stroke-width="2"/>
+<path d="M1120 975v12m-16 0h32m-26 7h20m-14 7h8" fill="none" stroke="#172c42" stroke-width="3" stroke-linejoin="round"/>
+<text x="850" y="965" text-anchor="start" font-size="19" fill="#172c42" font-weight="700">S2  Calibrate</text>
+<circle cx="415" cy="330" r="5" fill="#c02636" stroke="#c02636" stroke-width="2"/>
+<circle cx="470" cy="372" r="5" fill="#172c42" stroke="#172c42" stroke-width="2"/>
+<circle cx="415" cy="650" r="5" fill="#c02636" stroke="#c02636" stroke-width="2"/>
+<circle cx="470" cy="692" r="5" fill="#172c42" stroke="#172c42" stroke-width="2"/>
+<path d="M60 1121H1240" fill="none" stroke="#172c42" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="60" y="1160" text-anchor="start" font-size="19" fill="#172c42" font-weight="700">Use the bridge wiring sheet to identify EXC and SIG. Wire colours vary. Leave B+ and B− open.</text>
+<text x="60" y="1197" text-anchor="start" font-size="18" fill="#495f71" font-weight="500">Filled dots join wires. Crossings without dots are separate. All ground symbols connect to U1 GND.</text>
+</svg>

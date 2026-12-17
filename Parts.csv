@@ -1,0 +1,28 @@
+Max quantity,Product,PartLark URL,Selection notes,Build numbers
+1,ESP32-WROOM-32E DevKit,https://partlark.xyz/p/c-esp32-wroom-32e-development-boards-7adcc435be,"Classic ESP32 development board with USB-C data, fitted male headers and exposed 3V3, GND, IO21, IO22 and IO34. Exclude bare modules and C3/S3 boards.",01 / 02 / 03 / 04 / 05 / 06 / 07 / 08 / 09 / 10
+1,0.96″ SSD1306 OLED,https://partlark.xyz/p/c-0-96-inch-128x64-ssd1306-oled-display-module-white-d0fc1dcfad,"128×64 white, four-pin I²C, 3.3 V operation and pull-ups, fitted headers. Skip SPI and SH1106.",01 / 02 / 03 / 04 / 05 / 06 / 07 / 08 / 09 / 10 / 15 / 16
+1,400-point breadboard,https://partlark.xyz/p/c-400-hole-solderless-breadboard-e58a571cfb,"Solderless, 2.54 mm. Only the five-hole groups are needed.",01 / 02 / 03 / 04 / 05 / 06 / 07 / 08 / 09 / 10 / 11 / 12 / 13 / 14 / 15 / 16
+1,Male-to-female leads,https://partlark.xyz/p/c-21cm-male-to-female-jumper-wires-30-pcs-7bc247e2f7,"One 30-piece set, 2.54 mm sockets. Keep leads together and short.",01 / 02 / 03 / 04 / 05 / 06 / 07 / 08 / 09 / 10 / 11 / 12 / 13 / 14 / 15 / 16
+1,USB data cable,https://partlark.xyz/p/c-usb-type-a-to-usb-type-c-data-cable-2d00ae1b77,USB-A host to USB-C DevKit. Reuse a matching data cable if your ports differ.,01 / 02 / 03 / 04 / 05 / 06 / 07 / 08 / 09 / 10
+1,BME280,https://partlark.xyz/p/c-bme280-modules-2a795a7929,"3.3 V I²C breakout with humidity. Select BME280 explicitly, even if the listing title also mentions BMP280.",01 / 16
+1,HW-390,https://partlark.xyz/p/c-capacitive-soil-moisture-sensor-hw-390-4f3bad7bdb,Capacitive analog probe rated for 3.3 V operation with AO and 2.54 mm male pins or included adapter to male pins. Check connector before buying.,03 / 16
+1,MPU6050,https://partlark.xyz/p/c-mpu-6050-gy-521-modules-00b9001fe7,"GY-521 with MPU-6050 fitted, 3.3 V supply compatible and AD0 biased low or high.",04 / 07 / 09
+1,VL53L0X,https://partlark.xyz/p/c-vl53l0x-v2-tof-ranging-module-45219e20f9,"V2 breakout with 3.3 V input, native I²C and onboard XSHUT pull-up. Avoid UART bridges and VL53L1X.",05 / 10
+1,Uno R3 compatible board,https://partlark.xyz/p/c-atmega328p-uno-r3-development-boards-06e098401a,"5 V, 16 MHz ATmega328P with USB-B and female sockets. Select the classic Uno layout.",11 / 12 / 13 / 14
+1,USB-A to USB-B,https://partlark.xyz/p/c-usb-type-a-to-usb-type-b-data-cable-d10ad4746c,Data cable for the specified Uno. Skip if supplied with the board.,11 / 12 / 13 / 14
+1,TM1637 display,https://partlark.xyz/p/c-tm1637-4-digit-seven-segment-display-module-8a69ba8dcc,"5 V four-digit module with CLK, DIO, GND and VCC. Fitted headers.",11 / 12 / 13 / 14
+1,Male-to-male leads,https://partlark.xyz/p/c-male-to-male-dupont-jumper-wires-65-pcs-3cf18c916f,One 65-piece pack for breadboard links.,11 / 12 / 13 / 14 / 15 / 16
+1,Red LED,https://partlark.xyz/p/c-5mm-red-through-hole-led-7b16334790,"5 mm through-hole indicator, standard low-current operation with external resistor.",11 / 12 / 16
+1,Green LED,https://partlark.xyz/p/c-f5-5mm-green-through-hole-led-7b5b908f1f,"5 mm through-hole indicator, standard low-current operation with external resistor.",11 / 12
+1,Yellow LED,https://partlark.xyz/p/c-5mm-clear-lens-yellow-led-long-leg-048ecfeb67,"5 mm through-hole indicator, standard low-current operation with external resistor.",11 / 12
+3,330 Ω resistor,https://partlark.xyz/p/c-1-4w-1-metal-film-resistor-204411d85b,"Select 330R, ¼ W axial, one per LED. Check pack quantity.",11 / 12 / 16
+1,HC-SR04,https://partlark.xyz/p/c-hc-sr04-modules-9b3836e1da,5 V four-pin TRIG and ECHO version.,11 / 14
+3,Momentary pushbutton,https://partlark.xyz/p/c-through-hole-2-pin-6x6x5mm-tactile-switch-9efbadc5e6,"Normally open 2-pin through-hole, 6 × 6 mm. Check pin pitch.",11 / 12 / 13 / 14 / 15 / 16
+1,1 kg load cell and HX711,https://partlark.xyz/p/c-weighing-pressure-sensor-with-hx711-ad-module-12d3ff68eb,Choose 1 kg four-wire full-bridge straight bar plus 5 V HX711 board. Confirm both pieces are included.,13
+1,SG90 positional servo,https://partlark.xyz/p/c-sg90-180-9g-micro-servo-3b9ee675a6,"180° version with horn and screw, rated for 5 V. Exclude continuous rotation.",14
+1,Regulated 5 V supply,https://partlark.xyz/p/c-5v-2a-ac-dc-power-adapter-ddb891d664,"Use a locally certified enclosed supply, 5 V DC 2 A, centre positive, 5.5 × 2.5 mm. Verify label and connector.",14
+1,DC jack to screw terminals,https://partlark.xyz/p/c-dc-5-5-2-5-mm-female-screw-terminal-power-adapter-1280db1e16,Female 5.5 × 2.5 mm. Check output polarity with a meter.,14
+1,470 µF electrolytic,https://partlark.xyz/p/c-aishi-25v-470uf-aluminum-electrolytic-capacitor-ers1em471f16ot-7c38b29116,25 V radial polarised capacitor. Negative stripe to common ground.,14
+1,Raspberry Pi Pico,https://partlark.xyz/p/c-raspberry-pi-pico-development-boards-41af1ac446,"Original RP2040 Pico, Micro-USB. Choose fitted male headers or solder two 20-pin strips before assembly.",15 / 16
+1,Micro-USB data cable,https://partlark.xyz/p/c-usb-type-a-to-micro-usb-data-cable-2f5687b23f,USB-A host to Pico Micro-B. Must carry data.,15 / 16
+1,KY-040 rotary encoder,https://partlark.xyz/p/c-ky-040-360-degree-rotary-encoder-module-7628e56a20,Five pins including push switch. Select a 3.3 V compatible version with pull-ups.,15
