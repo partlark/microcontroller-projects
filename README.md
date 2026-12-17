@@ -1,5 +1,7 @@
 # 16 electronics projects for Arduino Uno, Raspberry Pi Pico and ESP32
 
+**Find every part on [PartLark](https://partlark.xyz/)** - compare offers for the boards, sensors and modules in these builds, and browse more [maker projects with parts lists](https://partlark.xyz/projects).
+
 Build a sweeping sonar display, weigh small parts, wire a USB media console or log a plant's growing conditions. Each guide includes an editable SVG schematic, a pin list, firmware, troubleshooting checks and direct [PartLark](https://partlark.xyz/) product links.
 
 **Start with a complete build** · [Sonar scanner](14-uno-sonar-scanner/) · [Tabletop scale](13-uno-hx711-scale/) · [Plant logger](16-pico-plant-logger/)
@@ -46,3 +48,7 @@ Projects 01–10 share an ESP32-WROOM-32E DevKit, 128×64 SSD1306 display and br
 All guides link their Instructables inspirations. These are independently drawn circuits and new implementations. Source popularity does not measure demand for this collection.
 
 [Uno R3](https://docs.arduino.cc/hardware/uno-rev3/) · [Pico documentation](https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html) · [ESP32 I²C](https://docs.espressif.com/projects/arduino-esp32/en/latest/api/i2c.html) · [CircuitPython HID](https://docs.circuitpython.org/projects/hid/en/latest/api.html) · [PartLark projects](https://partlark.xyz/projects)
+
+---
+
+[PartLark](https://partlark.xyz/) is a parts search for makers. Every build here has a [parts list on PartLark](https://partlark.xyz/projects) with linked product pages.
