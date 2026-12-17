@@ -1,6 +1,6 @@
 # Parts for ESP32 Wi-Fi OLED message board
 
-[Build guide](README.md) · [CSV with direct product URLs](BOM.csv)
+[Build guide](README.md) · [CSV with direct product URLs](BOM.csv) · [Parts list on PartLark](https://partlark.xyz/projects/suwbx8tqsm/esp32-wi-fi-oled-message-board-you-update-from-your-phone)
 
 | Qty | PartLark product | Variant to select |
 |---:|---|---|

@@ -1,6 +1,6 @@
 # Parts for ESP32 Wi-Fi signal strength meter
 
-[Build guide](README.md) · [CSV with direct product URLs](BOM.csv)
+[Build guide](README.md) · [CSV with direct product URLs](BOM.csv) · [Parts list on PartLark](https://partlark.xyz/projects/sbqfs6jkmr/esp32-wi-fi-signal-strength-meter-with-oled-bar-graph)
 
 | Qty | PartLark product | Variant to select |
 |---:|---|---|

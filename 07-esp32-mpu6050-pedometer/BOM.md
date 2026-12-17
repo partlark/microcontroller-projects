@@ -1,6 +1,6 @@
 # Parts for ESP32 MPU6050 step counter
 
-[Build guide](README.md) · [CSV with direct product URLs](BOM.csv)
+[Build guide](README.md) · [CSV with direct product URLs](BOM.csv) · [Parts list on PartLark](https://partlark.xyz/projects/d9s3b5nmqj/esp32-mpu6050-pedometer-step-counter-with-serial-plot)
 
 | Qty | PartLark product | Variant to select |
 |---:|---|---|

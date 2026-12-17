@@ -1,6 +1,6 @@
 # Parts for ESP32 digital spirit level with MPU6050
 
-[Build guide](README.md) · [CSV with direct product URLs](BOM.csv)
+[Build guide](README.md) · [CSV with direct product URLs](BOM.csv) · [Parts list on PartLark](https://partlark.xyz/projects/5vh255966s/esp32-digital-spirit-level-with-mpu6050-and-ssd1306-oled)
 
 | Qty | PartLark product | Variant to select |
 |---:|---|---|

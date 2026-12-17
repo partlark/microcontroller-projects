@@ -1,6 +1,8 @@
 # Arduino Uno R3 · Two-player reaction timer
 
 [All builds](../README.md) · [Parts and variants](BOM.md) · [BOM CSV](BOM.csv) · [Source](Duel/Duel.ino) · [Full-size schematic](wiring.svg)
+**Parts list and prices on PartLark:** [Arduino Uno R3 · Two-player reaction timer on PartLark](https://partlark.xyz/projects/rch5u2s3ad/arduino-uno-two-player-reaction-timer-game-with-tm1637-score)
+
 
 Build a two-player reflex console with a random start delay, separate player lamps, a false-start rule and a score display. Both player inputs are sampled from the same ATmega328P port in one read, so simultaneous presses in one sample are treated as a draw.
 
@@ -49,3 +51,21 @@ Run one controller ground to a common breadboard rail and label the logic supply
 ## Project inspiration
 
 [Arduino 2 Player Game](https://www.instructables.com/Arduino-2-player-game/) on Instructables inspired this build. Follow the circuit and firmware in this folder together.
+
+## Buy the parts on PartLark
+
+Open the [Arduino Uno R3 · Two-player reaction timer parts list on PartLark](https://partlark.xyz/projects/rch5u2s3ad/arduino-uno-two-player-reaction-timer-game-with-tm1637-score) to compare offers for every part, or pick the parts one by one:
+
+- 1 × [Uno R3 compatible board](https://partlark.xyz/p/c-atmega328p-uno-r3-development-boards-06e098401a) - 5 V, 16 MHz ATmega328P with USB-B and female sockets. Select the classic Uno layout.
+- 1 × [USB-A to USB-B](https://partlark.xyz/p/c-usb-type-a-to-usb-type-b-data-cable-d10ad4746c) - Data cable for the specified Uno. Skip if supplied with the board.
+- 1 × [TM1637 display](https://partlark.xyz/p/c-tm1637-4-digit-seven-segment-display-module-8a69ba8dcc) - 5 V four-digit module with CLK, DIO, GND and VCC. Fitted headers.
+- 1 × [400-point breadboard](https://partlark.xyz/p/c-400-hole-solderless-breadboard-e58a571cfb) - Solderless, 2.54 mm. Check the power rails for breaks.
+- 1 × [Male-to-female leads](https://partlark.xyz/p/c-21cm-male-to-female-jumper-wires-30-pcs-7bc247e2f7) - One 30-piece set, 2.54 mm sockets. Keep leads together and short.
+- 1 × [Male-to-male leads](https://partlark.xyz/p/c-male-to-male-dupont-jumper-wires-65-pcs-3cf18c916f) - One 65-piece pack for breadboard links.
+- 1 × [Red LED](https://partlark.xyz/p/c-5mm-red-through-hole-led-7b16334790) - 5 mm through-hole indicator, standard low-current operation with external resistor.
+- 1 × [Green LED](https://partlark.xyz/p/c-f5-5mm-green-through-hole-led-7b5b908f1f) - 5 mm through-hole indicator, standard low-current operation with external resistor.
+- 1 × [Yellow LED](https://partlark.xyz/p/c-5mm-clear-lens-yellow-led-long-leg-048ecfeb67) - 5 mm through-hole indicator, standard low-current operation with external resistor.
+- 3 × [330 Ω resistor](https://partlark.xyz/p/c-1-4w-1-metal-film-resistor-204411d85b) - Select 330R, ¼ W axial, one per LED. Check pack quantity.
+- 3 × [Momentary pushbutton](https://partlark.xyz/p/c-through-hole-2-pin-6x6x5mm-tactile-switch-9efbadc5e6) - Normally open 2-pin through-hole, 6 × 6 mm. Check pin pitch.
+
+More builds: [PartLark projects](https://partlark.xyz/projects).

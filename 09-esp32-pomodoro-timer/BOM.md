@@ -1,6 +1,6 @@
 # Parts for ESP32 tilt-controlled Pomodoro timer
 
-[Build guide](README.md) · [CSV with direct product URLs](BOM.csv)
+[Build guide](README.md) · [CSV with direct product URLs](BOM.csv) · [Parts list on PartLark](https://partlark.xyz/projects/frkdyahmje/esp32-tilt-controlled-pomodoro-timer-with-mpu6050-and-oled)
 
 | Qty | PartLark product | Variant to select |
 |---:|---|---|

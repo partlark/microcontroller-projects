@@ -1,6 +1,8 @@
 # ESP32 Wi-Fi NTP clock with local time and UTC
 
 [All builds](../README.md) · [PartLark BOM](BOM.md) · [CSV](BOM.csv) · [Arduino sketch](Clock/Clock.ino)
+**Parts list and prices on PartLark:** [ESP32 Wi-Fi NTP clock with local time and UTC on PartLark](https://partlark.xyz/projects/m9y38akbm6/esp32-wi-fi-ntp-clock-with-local-time-utc-and-ssd1306-oled-a)
+
 
 Build a desk clock that shows local time down to the second, plus UTC and its date for colleagues in other time zones. The ESP32 asks an internet time server for the time, then applies daylight saving rules locally. If Wi-Fi drops, the clock keeps ticking on the ESP32 and labels the display offline. A cold start needs network access.
 
@@ -56,3 +58,15 @@ If upload stalls at Connecting, hold BOOT until writing starts, then release it.
 ## Design credit
 
 Inspired by [ESP32 Clock Using WiFi, ESP-NOW, & Cellular](https://www.instructables.com/ESP32-Clock-Using-WiFi-ESP-NOW-Cellular/) by Proto G on Instructables. This build uses its own sketch and wiring. Use the schematic above throughout.
+
+## Buy the parts on PartLark
+
+Open the [ESP32 Wi-Fi NTP clock with local time and UTC parts list on PartLark](https://partlark.xyz/projects/m9y38akbm6/esp32-wi-fi-ntp-clock-with-local-time-utc-and-ssd1306-oled-a) to compare offers for every part, or pick the parts one by one:
+
+- 1 × [ESP32-WROOM-32E DevKit](https://partlark.xyz/p/c-esp32-wroom-32e-development-boards-7adcc435be) - Classic ESP32 development board with USB-C data, fitted male headers and exposed 3V3, GND, IO21, IO22 and IO34. Exclude bare modules and C3/S3 boards.
+- 1 × [0.96″ SSD1306 OLED](https://partlark.xyz/p/c-0-96-inch-128x64-ssd1306-oled-display-module-white-d0fc1dcfad) - 128×64 white, four-pin I²C, 3.3 V operation and pull-ups, fitted headers. Skip SPI and SH1106.
+- 1 × [400-point breadboard](https://partlark.xyz/p/c-400-hole-solderless-breadboard-e58a571cfb) - Solderless, 2.54 mm. Only the five-hole groups are needed.
+- 1 × [Male-to-female leads](https://partlark.xyz/p/c-21cm-male-to-female-jumper-wires-30-pcs-7bc247e2f7) - One 30-piece set, 2.54 mm sockets. Keep leads together and short.
+- 1 × [USB data cable](https://partlark.xyz/p/c-usb-type-a-to-usb-type-c-data-cable-2d00ae1b77) - USB-A host to USB-C DevKit. Reuse a matching data cable if your ports differ.
+
+More builds: [PartLark projects](https://partlark.xyz/projects).

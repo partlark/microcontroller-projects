@@ -1,6 +1,6 @@
 # Parts for ESP32 capacitive soil moisture monitor
 
-[Build guide](README.md) · [CSV with direct product URLs](BOM.csv)
+[Build guide](README.md) · [CSV with direct product URLs](BOM.csv) · [Parts list on PartLark](https://partlark.xyz/projects/3escdn92zz/esp32-capacitive-soil-moisture-monitor-with-two-point-calibr)
 
 | Qty | PartLark product | Variant to select |
 |---:|---|---|

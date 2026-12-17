@@ -1,6 +1,6 @@
 # Parts for ESP32 Wi-Fi NTP clock with local time and UTC
 
-[Build guide](README.md) · [CSV with direct product URLs](BOM.csv)
+[Build guide](README.md) · [CSV with direct product URLs](BOM.csv) · [Parts list on PartLark](https://partlark.xyz/projects/m9y38akbm6/esp32-wi-fi-ntp-clock-with-local-time-utc-and-ssd1306-oled-a)
 
 | Qty | PartLark product | Variant to select |
 |---:|---|---|

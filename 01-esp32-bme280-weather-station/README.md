@@ -1,6 +1,8 @@
 # ESP32 weather station with BME280 and OLED
 
 [All builds](../README.md) · [PartLark BOM](BOM.md) · [CSV](BOM.csv) · [Arduino sketch](Weather/Weather.ino)
+**Parts list and prices on PartLark:** [ESP32 weather station with BME280 and OLED on PartLark](https://partlark.xyz/projects/vqv96kbque/esp32-bme280-weather-station-with-ssd1306-oled-and-pressure)
+
 
 See temperature, relative humidity and local air pressure at a glance. Leave the station running for an hour and a fourth line shows how far pressure has moved. The OLED updates every few seconds while a 61-slot buffer keeps one pressure sample per minute. A serial CSV stream makes it easy to compare conditions before and after opening a window. This indoor version works offline.
 
@@ -54,3 +56,16 @@ If upload stalls at Connecting, hold BOOT until writing starts, then release it.
 ## Design credit
 
 Inspired by [ESP32 WiFi Weather Station](https://www.instructables.com/ESP32-WiFi-Weather-Station-With-a-BME280-Sensor/) by educ8s on Instructables. This build uses its own sketch and wiring. Use the schematic above throughout.
+
+## Buy the parts on PartLark
+
+Open the [ESP32 weather station with BME280 and OLED parts list on PartLark](https://partlark.xyz/projects/vqv96kbque/esp32-bme280-weather-station-with-ssd1306-oled-and-pressure) to compare offers for every part, or pick the parts one by one:
+
+- 1 × [ESP32-WROOM-32E DevKit](https://partlark.xyz/p/c-esp32-wroom-32e-development-boards-7adcc435be) - Classic ESP32 development board with USB-C data, fitted male headers and exposed 3V3, GND, IO21, IO22 and IO34. Exclude bare modules and C3/S3 boards.
+- 1 × [0.96″ SSD1306 OLED](https://partlark.xyz/p/c-0-96-inch-128x64-ssd1306-oled-display-module-white-d0fc1dcfad) - 128×64 white, four-pin I²C, 3.3 V operation and pull-ups, fitted headers. Skip SPI and SH1106.
+- 1 × [400-point breadboard](https://partlark.xyz/p/c-400-hole-solderless-breadboard-e58a571cfb) - Solderless, 2.54 mm. Only the five-hole groups are needed.
+- 1 × [Male-to-female leads](https://partlark.xyz/p/c-21cm-male-to-female-jumper-wires-30-pcs-7bc247e2f7) - One 30-piece set, 2.54 mm sockets. Keep leads together and short.
+- 1 × [USB data cable](https://partlark.xyz/p/c-usb-type-a-to-usb-type-c-data-cable-2d00ae1b77) - USB-A host to USB-C DevKit. Reuse a matching data cable if your ports differ.
+- 1 × [BME280](https://partlark.xyz/p/c-bme280-modules-2a795a7929) - 3.3 V I²C breakout with humidity. Select BME280 explicitly, even if the listing title also mentions BMP280.
+
+More builds: [PartLark projects](https://partlark.xyz/projects).

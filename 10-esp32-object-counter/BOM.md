@@ -1,6 +1,6 @@
 # Parts for ESP32 VL53L0X object counter
 
-[Build guide](README.md) · [CSV with direct product URLs](BOM.csv)
+[Build guide](README.md) · [CSV with direct product URLs](BOM.csv) · [Parts list on PartLark](https://partlark.xyz/projects/33huvahbvw/esp32-vl53l0x-object-counter-with-oled)
 
 | Qty | PartLark product | Variant to select |
 |---:|---|---|

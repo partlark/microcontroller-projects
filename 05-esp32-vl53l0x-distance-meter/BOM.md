@@ -1,6 +1,6 @@
 # Parts for ESP32 VL53L0X distance meter
 
-[Build guide](README.md) · [CSV with direct product URLs](BOM.csv)
+[Build guide](README.md) · [CSV with direct product URLs](BOM.csv) · [Parts list on PartLark](https://partlark.xyz/projects/egw56p8v77/esp32-vl53l0x-distance-meter-with-oled-millimetres-and-inche)
 
 | Qty | PartLark product | Variant to select |
 |---:|---|---|

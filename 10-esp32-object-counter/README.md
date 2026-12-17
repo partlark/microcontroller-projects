@@ -1,6 +1,8 @@
 # ESP32 VL53L0X object counter
 
 [All builds](../README.md) · [PartLark BOM](BOM.md) · [CSV](BOM.csv) · [Arduino sketch](Passes/Passes.ino)
+**Parts list and prices on PartLark:** [ESP32 VL53L0X object counter on PartLark](https://partlark.xyz/projects/33huvahbvw/esp32-vl53l0x-object-counter-with-oled)
+
 
 Count objects passing across a short gap on a workbench. A fixed backstop gives the distance sensor a repeatable view when the path is clear. Two consecutive near readings count one object. Two clear readings prepare the next count. This single-sensor adaptation counts passes in either direction and cannot infer occupancy.
 
@@ -54,3 +56,16 @@ If upload stalls at Connecting, hold BOOT until writing starts, then release it.
 ## Design credit
 
 Inspired by [Ultrasonic Occupancy Counter](https://www.instructables.com/Occupancy-Counter-2-way/) by Harrrry on Instructables. This build uses its own sketch and wiring. Use the schematic above throughout.
+
+## Buy the parts on PartLark
+
+Open the [ESP32 VL53L0X object counter parts list on PartLark](https://partlark.xyz/projects/33huvahbvw/esp32-vl53l0x-object-counter-with-oled) to compare offers for every part, or pick the parts one by one:
+
+- 1 × [ESP32-WROOM-32E DevKit](https://partlark.xyz/p/c-esp32-wroom-32e-development-boards-7adcc435be) - Classic ESP32 development board with USB-C data, fitted male headers and exposed 3V3, GND, IO21, IO22 and IO34. Exclude bare modules and C3/S3 boards.
+- 1 × [0.96″ SSD1306 OLED](https://partlark.xyz/p/c-0-96-inch-128x64-ssd1306-oled-display-module-white-d0fc1dcfad) - 128×64 white, four-pin I²C, 3.3 V operation and pull-ups, fitted headers. Skip SPI and SH1106.
+- 1 × [400-point breadboard](https://partlark.xyz/p/c-400-hole-solderless-breadboard-e58a571cfb) - Solderless, 2.54 mm. Only the five-hole groups are needed.
+- 1 × [Male-to-female leads](https://partlark.xyz/p/c-21cm-male-to-female-jumper-wires-30-pcs-7bc247e2f7) - One 30-piece set, 2.54 mm sockets. Keep leads together and short.
+- 1 × [USB data cable](https://partlark.xyz/p/c-usb-type-a-to-usb-type-c-data-cable-2d00ae1b77) - USB-A host to USB-C DevKit. Reuse a matching data cable if your ports differ.
+- 1 × [VL53L0X](https://partlark.xyz/p/c-vl53l0x-v2-tof-ranging-module-45219e20f9) - V2 breakout with 3.3 V input, native I²C and onboard XSHUT pull-up. Avoid UART bridges and VL53L1X.
+
+More builds: [PartLark projects](https://partlark.xyz/projects).

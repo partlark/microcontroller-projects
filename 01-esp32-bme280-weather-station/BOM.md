@@ -1,6 +1,6 @@
 # Parts for ESP32 weather station with BME280 and OLED
 
-[Build guide](README.md) · [CSV with direct product URLs](BOM.csv)
+[Build guide](README.md) · [CSV with direct product URLs](BOM.csv) · [Parts list on PartLark](https://partlark.xyz/projects/vqv96kbque/esp32-bme280-weather-station-with-ssd1306-oled-and-pressure)
 
 | Qty | PartLark product | Variant to select |
 |---:|---|---|
